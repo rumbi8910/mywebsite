@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Начало</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script>emailjs.init("YOUR_PUBLIC_KEY");</script>
+</head>
+<body>
+
+<header>
+    <h1>Модерен Сайт</h1>
+</header>
+
+<nav>
+    <a href="index.html">Начало</a>
+    <a href="about.html">За нас</a>
+    <a href="contact.html">Контакти</a>
+</nav>
+
+<main>
+    <h2>Галерия</h2>
+    <div class="slider">
+        <div class="slides">
+            <img src="https://via.placeholder.com/800x400?text=Слайд+1" alt="Слайд 1">
+            <img src="https://via.placeholder.com/800x400?text=Слайд+2" alt="Слайд 2">
+            <img src="https://via.placeholder.com/800x400?text=Слайд+3" alt="Слайд 3">
+        </div>
+    </div>
+</main>
+
+<footer>
+    &copy; 2026 Моят Сайт
+</footer>
+
+<script src="slider.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

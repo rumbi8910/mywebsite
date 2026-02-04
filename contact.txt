@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Контакти</h1>
+</header>
+
+<nav>
+    <a href="index.html">Начало</a>
+    <a href="about.html">За нас</a>
+    <a href="contact.html">Контакти</a>
+</nav>
+
+<main>
+    <h2>Свържете се с нас</h2>
+    <form id="contactForm" onsubmit="submitContactForm(event)">
+        <input type="text" id="name" placeholder="Вашето име" required>
+        <input type="email" id="email" placeholder="Вашият имейл" required>
+        <textarea id="message" placeholder="Вашето съобщение" rows="5" required></textarea>
+        <button type="submit">Изпрати</button>
+    </form>
+</main>
+
+<footer>
+    &copy; 2026 Моят Уебсайт
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+<script type="text/javascript" src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init("YOUR_PUBLIC_KEY"); // замени с твоя public_key
+   })();
+</script>

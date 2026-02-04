@@ -1,0 +1,25 @@
+// EmailJS интеграция
+emailjs.init("YOUR_PUBLIC_KEY");
+
+function submitContactForm(event) {
+    event.preventDefault();
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const message = document.getElementById("message").value;
+
+    if(name && email && message){
+        emailjs.send("YOUR_SERVICE_ID", "YOUR_TEMPLATE_ID", {
+            from_name: name,
+            from_email: email,
+            message: message
+        }).then(() => {
+            alert("Съобщението е изпратено успешно!");
+            document.getElementById("contactForm").reset();
+        }).catch((error) => {
+            alert("Възникна грешка. Опитайте по-късно.");
+            console.error(error);
+        });
+    } else {
+        alert("Моля, попълнете всички полета.");
+    }
+}
